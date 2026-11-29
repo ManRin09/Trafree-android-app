@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trafree</string>
+
+    <!-- Marca común -->
+    <string name="brand_name">TRAFREE</string>
+    <string name="brand_subtitle" formatted="false">Movilidad urbana · 0% comisión</string>
+
+    <!-- Login -->
+    <string name="login_card_title">ACCESO A TU CUENTA</string>
+    <string name="label_email">E-mail</string>
+    <string name="hint_email">usuario@trafree.com</string>
+    <string name="label_password">Contraseña</string>
+    <string name="hint_password">••••••••</string>
+    <string name="btn_iniciar_sesion">INICIAR SESIÓN</string>
+    <string name="link_ir_registro">¿No tienes cuenta? Regístrate aquí</string>
+    <string name="login_demo_hint">Acceso demo: usuario@trafree.com · 123456</string>
+
+    <!-- Registro -->
+    <string name="registro_title">Crear cuenta</string>
+    <string name="registro_subtitle">Únete a la movilidad justa sin intermediarios</string>
+    <string name="label_documento">Documento</string>
+    <string name="hint_documento">Ej. 1020304050</string>
+    <string name="label_nombre">Nombre</string>
+    <string name="hint_nombre">Ej. Camila</string>
+    <string name="label_apellido">Apellido</string>
+    <string name="hint_apellido">Ej. Gómez</string>
+    <string name="label_correo">Correo electrónico</string>
+    <string name="hint_correo">correo@ejemplo.com</string>
+    <string name="hint_password_registro">Mínimo 6 caracteres</string>
+    <string name="btn_crear_cuenta">CREAR CUENTA</string>
+    <string name="btn_volver_login">VOLVER AL LOGIN</string>
+
+    <!-- Home -->
+    <string name="home_saludo">Hola, %1$s</string>
+    <string name="home_saludo_default">Hola, Usuario Demo</string>
+    <string name="home_badge_modo" formatted="false">MODO PASAJERO · 0% COMISIÓN</string>
+    <string name="home_banner_title">TARIFA DIRECTA SIN RECARGOS</string>
+    <string name="home_banner_desc" formatted="false">El 100% del valor acordado va directo al conductor.</string>
+    <string name="home_card_title">Solicitar un viaje</string>
+    <string name="home_card_subtitle">Indica tu ubicación actual y hacia dónde te diriges</string>
+    <string name="label_recogida">Punto de recogida</string>
+    <string name="hint_recogida">Ej. Avenida Central, Entrada principal</string>
+    <string name="label_destino">Destino</string>
+    <string name="hint_destino">Ej. Aeropuerto / Centro Empresarial</string>
+    <string name="btn_solicitar_viaje">SOLICITAR VIAJE</string>
+    <string name="home_estado_buscando">BUSCANDO CONDUCTOR CERCANO</string>
+    <string name="home_estado_ruta">Ruta: %1$s → %2$s</string>
+    <string name="btn_cerrar_sesion">CERRAR SESIÓN</string>
+
+    <!-- Mensajes / Validaciones -->
+    <string name="msg_campos_vacios">Por favor, completa todos los campos</string>
+    <string name="msg_credenciales_invalidas">Correo o contraseña incorrectos</string>
+    <string name="msg_bienvenida">¡Bienvenido, %1$s!</string>
+    <string name="msg_email_existente">Este correo electrónico ya está registrado</string>
+    <string name="msg_registro_exitoso">Cuenta creada con éxito. Ahora puedes iniciar sesión</string>
+    <string name="msg_registro_error">No fue posible registrar la cuenta. Intenta nuevamente</string>
+    <string name="msg_campos_viaje_vacios">Ingresa el punto de recogida y el destino para continuar</string>
+    <string name="msg_buscando_conductor">Buscando conductor disponible hacia %1$s…</string>
+    <string name="msg_sesion_cerrada">Sesión finalizada</string>
+</resources>
